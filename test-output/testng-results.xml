@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="8" passed="8" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-17T13:18:24 IST" name="orangehrm testsuite" finished-at="2026-02-17T13:20:10 IST" duration-ms="106197">
+    <groups>
+      <group name="cucumber">
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testrunners.AdminLoginTest@48f2bd5b]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testrunners.EmpRegisterTest@5aa9e4eb]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testrunners.UserRegisterTest@139982de]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testrunners.UserLogin@31190526]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+      </group> <!-- cucumber -->
+    </groups>
+    <test started-at="2026-02-17T13:18:24 IST" name="Admin Login Test" finished-at="2026-02-17T13:19:09 IST" duration-ms="44794">
+      <class name="testrunners.AdminLoginTest">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:testrunners.AdminLoginTest@48f2bd5b]" started-at="2026-02-17T13:18:24 IST" name="setUpClass" finished-at="2026-02-17T13:18:25 IST" duration-ms="982" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@4b8137c5]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testrunners.AdminLoginTest@48f2bd5b]" started-at="2026-02-17T13:18:25 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-02-17T13:18:36 IST" duration-ms="10958" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Check Admin Login with valid credentials"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Admin Login"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testrunners.AdminLoginTest@48f2bd5b]" started-at="2026-02-17T13:18:36 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-02-17T13:18:46 IST" duration-ms="9825" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Check Admin Login with invalid credentials"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Admin Login"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testrunners.AdminLoginTest@48f2bd5b]" started-at="2026-02-17T13:18:46 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-02-17T13:18:59 IST" duration-ms="12900" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Check Admin Login with invalid credentials"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Admin Login"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testrunners.AdminLoginTest@48f2bd5b]" started-at="2026-02-17T13:18:59 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-02-17T13:19:04 IST" duration-ms="5275" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Check Admin Login with invalid credentials"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Admin Login"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testrunners.AdminLoginTest@48f2bd5b]" started-at="2026-02-17T13:19:04 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-02-17T13:19:09 IST" duration-ms="4707" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Check Admin Login with invalid credentials"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Admin Login"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:testrunners.AdminLoginTest@48f2bd5b]" started-at="2026-02-17T13:19:09 IST" name="tearDownClass" finished-at="2026-02-17T13:19:09 IST" duration-ms="48" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- testrunners.AdminLoginTest -->
+    </test> <!-- Admin Login Test -->
+    <test started-at="2026-02-17T13:19:09 IST" name="Employee Registration Test" finished-at="2026-02-17T13:19:23 IST" duration-ms="14205">
+      <class name="testrunners.EmpRegisterTest">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:testrunners.EmpRegisterTest@5aa9e4eb]" started-at="2026-02-17T13:19:09 IST" name="setUpClass" finished-at="2026-02-17T13:19:09 IST" duration-ms="48" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@77f4c040]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testrunners.EmpRegisterTest@5aa9e4eb]" started-at="2026-02-17T13:19:09 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-02-17T13:19:23 IST" duration-ms="14113" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Check Admin able to Create New Employee or not?"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Employee Registration"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:testrunners.EmpRegisterTest@5aa9e4eb]" started-at="2026-02-17T13:19:23 IST" name="tearDownClass" finished-at="2026-02-17T13:19:23 IST" duration-ms="33" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- testrunners.EmpRegisterTest -->
+    </test> <!-- Employee Registration Test -->
+    <test started-at="2026-02-17T13:19:23 IST" name="User Register Test" finished-at="2026-02-17T13:19:51 IST" duration-ms="27673">
+      <class name="testrunners.UserRegisterTest">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:testrunners.UserRegisterTest@139982de]" started-at="2026-02-17T13:19:23 IST" name="setUpClass" finished-at="2026-02-17T13:19:23 IST" duration-ms="40" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@606a1bc4]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testrunners.UserRegisterTest@139982de]" started-at="2026-02-17T13:19:23 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-02-17T13:19:51 IST" duration-ms="27600" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["check new user able to create or not?"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["UserRegisteration"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:testrunners.UserRegisterTest@139982de]" started-at="2026-02-17T13:19:51 IST" name="tearDownClass" finished-at="2026-02-17T13:19:51 IST" duration-ms="22" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- testrunners.UserRegisterTest -->
+    </test> <!-- User Register Test -->
+    <test started-at="2026-02-17T13:19:51 IST" name="User login" finished-at="2026-02-17T13:20:10 IST" duration-ms="19382">
+      <class name="testrunners.UserLogin">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:testrunners.UserLogin@31190526]" started-at="2026-02-17T13:19:51 IST" name="setUpClass" finished-at="2026-02-17T13:19:51 IST" duration-ms="32" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@6a15b73]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testrunners.UserLogin@31190526]" started-at="2026-02-17T13:19:51 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-02-17T13:20:10 IST" duration-ms="19318" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["check user login with valid credentials"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["user login"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:testrunners.UserLogin@31190526]" started-at="2026-02-17T13:20:10 IST" name="tearDownClass" finished-at="2026-02-17T13:20:10 IST" duration-ms="20" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- testrunners.UserLogin -->
+    </test> <!-- User login -->
+  </suite> <!-- orangehrm testsuite -->
+</testng-results>
